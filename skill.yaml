@@ -1,0 +1,5 @@
+name: "imozuru_style_research"
+title: "芋づる式調査"
+description: "知らない分野を、用語と人と媒体の地図から原文までたどり、調査の論点ごとにファイル名と行番号と原文引用で渡す深い調査を行うときに使う。"
+category: "Work and knowledge"
+include_in_prompt: true
