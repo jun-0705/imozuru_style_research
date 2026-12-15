@@ -1,0 +1,5 @@
+name: imogui
+description: imozuru（または同等の形式）で集めた原文の束を、読み手が判断に使える形に束ね直すときに使う。論文・制度・技術の集めた材料から「結論は何で、どの前提が崩れれば変わるか」まで踏み込んだ洞察レポートが要るとき、または調査の統合・統合の監査を頼まれたとき。原文を集める作業そのものは imozuru が担い、imogui は集まった後の統合を担う。
+version: 3.1.0
+author: MaryCache (imozuru) — Muse adaptation
+license: MIT
